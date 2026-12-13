@@ -1,5 +1,7 @@
 # AD User Audit Toolkit
 
+> **New to this?** Read the [step-by-step PDF guide](AD-User-Audit-Toolkit-Guide.pdf). It is written for beginners.
+
 Read-only PowerShell audit of Active Directory user accounts. It produces CSV findings and a short HTML summary.
 
 ## What it finds
